@@ -115,19 +115,6 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
       </p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🎬 <a href="https://portofolio-rose-ten-34.vercel.app">Creative Code, Portfolio & AI Agent Tooling</a></h3>
-      <p><b>Web Portfolio, Video Code & Workflow Automation</b> — Includes my corporate-styled React/Vite portfolio, frame-accurate 9:16 motion-graphics video engineering with <b>Remotion</b>, an interactive <b>D3.js</b> sketchnote mind-map generator skill, and automated <b>LinkedIn REST API & Playwright MCP</b> publishing tools.<br/>🔗 <a href="https://portofolio-rose-ten-34.vercel.app">Live Portfolio</a> · <a href="https://github.com/Puguh-Muqoddam/portofolio">GitHub Repo</a></p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Remotion-0055FF?style=flat-square" alt="Remotion" />
-        <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat-square" alt="D3.js" />
-        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      </p>
-    </td>
-  </tr>
 </table>
 
 <br/>
@@ -144,7 +131,7 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
 
 | Category | Competencies & Applied Skills |
 |:---|:---|
-| **Full-Stack & Edge Cloud Engineering** | Next.js 16 (App Router & RSC) · React 19 · TypeScript (Strict Mode) · Tailwind CSS v4 · Prisma 7 & PostgreSQL (Supabase) · Cloudflare Workers & Hyperdrive · Vitest & ESLint · Programmatic Video (Remotion) & D3.js Visualization |
+| **Full-Stack & Edge Cloud Engineering** | Next.js 16 (App Router & RSC) · React 19 · TypeScript (Strict Mode) · Tailwind CSS v4 · Prisma 7 & PostgreSQL (Supabase) · Cloudflare Workers & Hyperdrive · Vitest & ESLint |
 | **Legislative & Legal-Tech Governance** | JDIH Legal Informatics (JDIHN Standard) · Statutory & Policy Drafting · Constitutional Reform (Ormawa) · Parliamentary Procedure · Regulatory Compliance & Institutional Governance · UU PDP No. 27/2022 & Copyright IP Compliance |
 | **Executive & Organizational Leadership** | B2B Venture Strategy (CEO) · Institutional Digital Transformation · Cross-Functional Coordination · KPI-CSI Performance Auditing · High-Accuracy Data Verification (1,079 Records @ 100%) |
 | **Islamic Economics, Econometrics & Impact** | Applied Panel & Pre/Post Econometrics (RStudio) · Grant Proposal & Accountability (IDR 15M TAWSEC) · Budget Optimization (70% Cost Reduction) · Fiqh Muamalah & MSME Feasibility |
@@ -168,9 +155,6 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Remotion-0055FF?style=for-the-badge" alt="Remotion" />
-  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge" alt="D3.js" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
