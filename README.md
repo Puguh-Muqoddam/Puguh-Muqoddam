@@ -37,7 +37,7 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
 
 - 🔭 **Dual Leadership**: Serving as **Head of Legislation Department & Tech Lead** at **BLM FEB UNAIR** and **CEO & Technical Architect** at **Mubarak Miles Tour**.
 - 💻 **Production Engineering Stack**: Building full-stack applications and edge platforms with **Next.js 16**, **React 19**, **TypeScript (Strict)**, **Tailwind CSS v4**, **Prisma 7**, **PostgreSQL (Supabase)**, **Cloudflare Workers + Hyperdrive**, and **Vitest**.
-- 📊 **Policy & Econometric Research**: Conducting applied empirical and regulatory research on **QRIS Consent-First FinTech Data Portability**, **Zakat–Income Tax Credit Fiscal Interfaces under UU HPP 35%**, and **Pre/Post & Panel Econometrics** in R and Python.
+- 📊 **Econometric & Impact Analysis**: Conducting applied pre/post and panel econometric evaluations in **RStudio** and **Python**, including quantitative green entrepreneurship impact assessments.
 - 🌊 **Grant-Funded Community Impact**: Led the IDR 15M **TAWSEC Banyusangka** (*UNAIR Sustain Action 2026*) zero-waste coastal MSME empowerment program and co-authored its peer-reviewed journal publication.
 - ⚡ **Efficiency & Governance Track Record**: Merged two organizational event concepts to cut budget costs by 70%, verified 1,079 e-voting records at 100% accuracy, and indexed 79 statutory instruments into an automated legal portal.
 
@@ -73,16 +73,6 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔐 <a href="https://qris-consent-governance.vercel.app">QRIS Consent Governance Simulator</a></h3>
-      <p><b>FinTech Data-Portability Prototype (Team Absolute PEAK)</b> — Interactive 9-step credit data-journey simulator across Merchant App, API Gateway, and Lender Console for 4 merchant risk profiles (<code>M101</code>, <code>M001</code>, <code>M061</code>, <code>M131</code>), featuring <b>SHA-256 hash-chained audit logs</b>, counterfactual scoring explanations, gateway policy enforcement checks, and EN/ID localization.<br/>🔗 <a href="https://qris-consent-governance.vercel.app">Live Interactive Prototype</a></p>
-      <p>
-        <img src="https://img.shields.io/badge/FinTech_Governance-1E90FF?style=flat-square" alt="FinTech Governance" />
-        <img src="https://img.shields.io/badge/SHA--256_Audit_Chain-0d1117?style=flat-square" alt="SHA-256" />
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-        <img src="https://img.shields.io/badge/Bilingual_EN%2FID-3178C6?style=flat-square" alt="EN/ID" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3>🎨 Kreiya — Human-Made Art & IP Licensing</h3>
       <p><b>100% Human-Made Commission Marketplace & PKM-K Architecture</b> — Full-stack platform protecting independent illustrators and traditional <i>kriya</i> artisans via slot-based milestone escrow (5% flat fee), <i>Proof-of-Process</i> layered-file verification (<code>.PSD</code>/<code>.CLIP</code>/<code>.PROCREATE</code>) compliant with <b>UU PDP No. 27/2022</b>, and automated <b>SHA-256</b> licensing certificates (<b>UU Hak Cipta No. 28/2014</b>).</p>
       <p>
@@ -92,8 +82,6 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
         <img src="https://img.shields.io/badge/Legal_IP_Tech-1E90FF?style=flat-square" alt="Legal Tech" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🌊 <a href="https://tawsec.acses.udahhabisdomaingratis.web.id/">TAWSEC Banyusangka — Coastal MSME Platform</a></h3>
       <p><b>UNAIR Sustain Action 2026 (IDR 15M Competitive Grant)</b> — 4-pillar coastal economic program and zero-waste marine downstreaming in Desa Banyusangka, Bangkalan, producing 3 commercial fish-based MSME lines (Abon Ikan Tongkol, Kerupuk Kulit Ikan, Tepung Tulang Ikan) with an e-catalog integrated with Shopee, Tokopedia & WhatsApp Business plus R econometric pre/post impact evaluation.<br/>🔗 <a href="https://tawsec.acses.udahhabisdomaingratis.web.id/">Live E-Catalog</a> · <a href="https://doi.org/10.55606/kreatif.v6i3.13108">Journal Article (DOI)</a></p>
@@ -103,6 +91,8 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
         <img src="https://img.shields.io/badge/Grant_IDR_15M-2EAD33?style=flat-square" alt="Grant" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>👘 JejakJetis (Jetasjetis) — Batik Tourism Ecosystem</h3>
       <p><b>Kampung Batik Jetis Sidoarjo Cultural Portal</b> — Integrated cultural tourism and local MSME (UMKM) web application featuring historical heritage mapping with Google Maps API, a dynamic Supabase PostgreSQL CMS catalog for batik workshops and culinary stalls, and online tour reservation ticketing powered by <b>Midtrans Snap</b>.</p>
@@ -114,8 +104,6 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
         <img src="https://img.shields.io/badge/Midtrans_Snap-1E90FF?style=flat-square" alt="Midtrans" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/Puguh-Muqoddam/blm-feb-unair-web">Portal Resmi BLM FEB UNAIR</a></h3>
       <p><b>Official Student Parliament Representation Portal</b> — Integrated student civic portal featuring <i>Bank Aspirasi</i> digital feedback intake, statutory archive routing, FAQ hub, and automated room/facility booking workflows.<br/>🔗 <a href="https://github.com/Puguh-Muqoddam/blm-feb-unair-web">GitHub Repo</a></p>
@@ -126,7 +114,9 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
         <img src="https://img.shields.io/badge/Civic_Tech-1E90FF?style=flat-square" alt="Civic Tech" />
       </p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>🎬 <a href="https://portofolio-rose-ten-34.vercel.app">Creative Code, Portfolio & AI Agent Tooling</a></h3>
       <p><b>Web Portfolio, Video Code & Workflow Automation</b> — Includes my corporate-styled React/Vite portfolio, frame-accurate 9:16 motion-graphics video engineering with <b>Remotion</b>, an interactive <b>D3.js</b> sketchnote mind-map generator skill, and automated <b>LinkedIn REST API & Playwright MCP</b> publishing tools.<br/>🔗 <a href="https://portofolio-rose-ten-34.vercel.app">Live Portfolio</a> · <a href="https://github.com/Puguh-Muqoddam/portofolio">GitHub Repo</a></p>
       <p>
@@ -142,13 +132,11 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
 
 <br/>
 
-## 📚 Research & Publications
+## 📚 Publications
 
-| Year | Publication / Study | Focus & Output |
+| Year | Publication | Focus & Output |
 |:---:|:---|:---|
 | **2026** | **Peer-Reviewed Journal Article** — Rohman, M. S., Dzikria, R. A., **Muqoddam, P.**, et al. (2026). *"Peningkatan Pemahaman Kewirausahaan Ibu Rumah Tangga Nelayan melalui Pelatihan Berbasis Green Entrepreneurship di Desa Banyusangka, Bangkalan."* *Kreatif: Jurnal Pengabdian Masyarakat Nusantara*, 6(3), 157–169. | Coastal MSME empowerment, green entrepreneurship, and quantitative pre/post impact evaluation in Bangkalan · [DOI: 10.55606/kreatif.v6i3.13108](https://doi.org/10.55606/kreatif.v6i3.13108) |
-| **2026** | **FinTech & Data Portability Paper** — **Muqoddam, P.**, Al-Farizi, F., Zuhair, M. I., & Ridwan, H. L. (*Team Absolute PEAK*, UNAIR & UMM). *"Unlocking Credit for Informal Micro-Merchants via QRIS: A Consent-First Data Portability Governance Design."* | Consent-first merchant credit governance, counterfactual explanations, R event-study econometrics, and [Interactive Simulator](https://qris-consent-governance.vercel.app) |
-| **2026** | **Fiscal & Sharia Tax Policy Research** — *"Rekonstruksi Antarmuka Fiskal Zakat dan Pajak Penghasilan Progresif 35% (UU HPP No. 7 Tahun 2021) di Indonesia."* | Qualitative fiscal-sharia policy study analyzing Zakat-as-Tax-Credit legal architecture, backed by automated `python-docx` academic review & manuscript build scripts |
 
 <br/>
 
@@ -157,7 +145,7 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
 | Category | Competencies & Applied Skills |
 |:---|:---|
 | **Full-Stack & Edge Cloud Engineering** | Next.js 16 (App Router & RSC) · React 19 · TypeScript (Strict Mode) · Tailwind CSS v4 · Prisma 7 & PostgreSQL (Supabase) · Cloudflare Workers & Hyperdrive · Vitest & ESLint · Programmatic Video (Remotion) & D3.js Visualization |
-| **Legislative, Fiscal & Legal-Tech Governance** | JDIH Legal Informatics (JDIHN Standard) · Statutory & Policy Drafting · Constitutional Reform (Ormawa) · Parliamentary Procedure · Islamic Public Finance & Tax–Zakat Governance · UU PDP No. 27/2022 & Copyright IP Compliance |
+| **Legislative & Legal-Tech Governance** | JDIH Legal Informatics (JDIHN Standard) · Statutory & Policy Drafting · Constitutional Reform (Ormawa) · Parliamentary Procedure · Regulatory Compliance & Institutional Governance · UU PDP No. 27/2022 & Copyright IP Compliance |
 | **Executive & Organizational Leadership** | B2B Venture Strategy (CEO) · Institutional Digital Transformation · Cross-Functional Coordination · KPI-CSI Performance Auditing · High-Accuracy Data Verification (1,079 Records @ 100%) |
 | **Islamic Economics, Econometrics & Impact** | Applied Panel & Pre/Post Econometrics (RStudio) · Grant Proposal & Accountability (IDR 15M TAWSEC) · Budget Optimization (70% Cost Reduction) · Fiqh Muamalah & MSME Feasibility |
 
@@ -242,7 +230,7 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
 |:---|:---|
 | **Digital Legal Infrastructure (JDIH)** | Architected and deployed `jdih-blm-febunair.my.id` with Next.js 16.3, TypeScript, Prisma 7, Cloudflare Hyperdrive & edge firewall, indexing **79 statutory instruments** and passing **52 Vitest automated tests**. |
 | **B2B Platform & Executive Leadership** | Directed Mubarak Miles Tour as CEO & Technical Architect, launching a Zero-Trust RLS & Cloudflare Hyperdrive booking platform with dynamic 14–45 pax fleet mapping. |
-| **Peer-Reviewed Publication & FinTech Prototype** | Co-authored a 2026 journal article in *Kreatif* (`DOI: 10.55606/kreatif.v6i3.13108`) and built the live **QRIS Consent Governance Simulator** with SHA-256 hash-chained audit logs. |
+| **Peer-Reviewed Journal Publication** | Co-authored a 2026 peer-reviewed journal article in *Kreatif: Jurnal Pengabdian Masyarakat Nusantara* (`DOI: 10.55606/kreatif.v6i3.13108`) evaluating green entrepreneurship impact in Bangkalan. |
 | **Academic & Competition Honours** | **Finalist** at International Development Student Conference (IDSC) UNAIR & Khatulistiwa International Scientific Paper Competition; **Semifinalist** at Management E[X]posed FEB UI & NBPC UNESA; **2nd Place Olympiad** & **2nd Place Business Plan** at Pekan Ilmiah AcSESOR FEB UNAIR. |
 | **Constitutional Reform & UU PEMIRA Enactment** | Chaired Sidang Konstitusi Ormawa (ratifying 1 constitutional amendment & founding UKMF ARSITEK) and presided as Presidium Sidang 1 enacting **UU No. 01/UU/BLMFEBUNAIR/VIII/2026 (UU PEMIRA)**. |
 | **100% Compliance & High-Accuracy Verification** | Processed 50+ institutional letters with 100% approval across 4 external-relations proposals (reaching DPRD JATIM, DPD RI, MK RI, KemenPU, BPK RI) and verified **1,079 voter accounts at 100% accuracy** during PEMIRA FEB 2024. |
@@ -312,7 +300,7 @@ I am a **Tech Lead - Organizational Systems & Policy**, **CEO & Technical Archit
 
 | Institution | Degree & Field of Study | GPA | Year |
 |:---|:---|:---:|:---:|
-| **Universitas Airlangga** | Bachelor of Islamic Economics *(Fiqh Muamalah, Islamic Public Finance, Islamic Tax & Zakat Law, Sharia Financial Accounting, Islamic Financial Statement Analysis, Applied Econometrics)* | **3.74 / 4.00** | 2024 — Present |
+| **Universitas Airlangga** | Bachelor of Islamic Economics *(Fiqh Muamalah, Islamic Public Finance, Islamic Bank Management, Islamic Monetary & Capital Markets, Sharia Financial Accounting, Islamic Financial Statement Analysis, Applied Econometrics)* | **3.74 / 4.00** | 2024 — Present |
 
 <br/>
 
